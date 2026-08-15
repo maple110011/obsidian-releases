@@ -46744,5 +46744,12 @@
     "author": "Frank6",
     "description": "DeepSeek Harness 理念的 Obsidian 实现：在 Obsidian 内运行 Cordis 插件体系与 agent，用户插件可直接扩展命令、工具与面板。中英文界面。 / An Obsidian implementation inspired by DeepSeek Harness: run a Cordis plugin system and agents inside Obsidian; user plugins extend commands, tools and panels. UI in Chinese & English. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "frank6com/obsidian-harness-like"
+  },
+  {
+    "id": "dsh-obsidian-math",
+    "name": "DSH Obsidian Math Assistant",
+    "author": "maple110011",
+    "description": "Math-focused, experimental DeepSeek Harness memory agent in the right sidebar: automatic dsh service management, layered long-term memory, note workflow, and proactive idea-memo reminders.",
+    "repo": "maple110011/dsh-obsidian-math"
   }
 ]
